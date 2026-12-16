@@ -1,0 +1,1 @@
+{"calls": {}, "effects": "仅计算输入的内容，不读写文件或联网。", "entry": "main.py:run", "id": "public_budget", "profile": {"limits": "仅供日常估算", "purpose": "扣除固定开销和日常支出，看看预算还剩多少。", "verify": "对照示例结果"}, "protocol": "sn.python/1", "version": "1.0.0"}
